@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Counter App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <div class="container">
+        <h1>COUNTER APP</h1>
+        <div id="counter-value">0</div>
+        
+        <div class="buttons">
+            <button class="btn decrement" onclick="decrement()">Decrement</button>
+            <button class="btn reset" onclick="reset()">Reset</button>
+            <button class="btn increment" onclick="increment()">Increment</button>
+        </div>
+    </div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<div class="password-wrapper">
+    <input type="password" id="password" placeholder="Enter Password">
+    <i class="fa-solid fa-eye" id="toggleEye" onclick="togglePassword()"></i>
+</div>
+
+<div class="project-box">
+    <h2>Number Checker</h2>
+    <p>Check if a number is Odd, Even, or Prime</p>
+    
+    <input type="number" id="numInput" placeholder="Enter a number...">
+    
+    <div class="button-group">
+        <button onclick="checkOddEven()">Check Odd/Even</button>
+        <button onclick="checkPrime()">Check Prime</button>
+    </div>
+
+    <div id="result" class="result-box">Result will appear here</div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
